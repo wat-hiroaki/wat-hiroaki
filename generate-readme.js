@@ -6,7 +6,7 @@ const techStackData = JSON.parse(fs.readFileSync('tech-stack-data.json', 'utf8')
 // バーグラフの最大幅
 const BAR_MAX = 25;
 
-// README 生成
+// 言語統計レポート生成
 let readme = '';
 
 // ヘッダー
@@ -30,9 +30,9 @@ entries.forEach(([tech, pct]) => {
 readme += '```\n\n';
 
 // フッター
-readme += `<sub>🤖 Updated automatically by GitHub Actions `;
+readme += `<sub>📊 GitHub language statistics `;
 readme += `| ${techStackData.repoCount} repos analyzed</sub>\n`;
 
 // ファイル出力
-fs.writeFileSync('README.md', readme);
-console.log('✅ README.md generated');
+fs.writeFileSync('tech-stack.txt', readme);
+console.log('✅ tech-stack.txt generated');

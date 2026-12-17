@@ -9,10 +9,10 @@ async function main() {
   fs.writeFileSync('tech-stack-data.json', JSON.stringify(data, null, 2));
   console.log('\n✅ Data fetched\n');
 
-  // Step 2: README生成
+  // Step 2: 言語統計レポート生成
   require('./generate-readme.js');
 
-  console.log('\n🎉 Done! README.md is ready.');
+  console.log('\n🎉 Done! tech-stack.txt is ready.');
 }
 
 main().catch(err => {
